@@ -2,7 +2,7 @@
 
 Independent open-source antenna analyzer firmware for the **4.3-inch DeepVNA 101 HW3.2**. Maintained by Jean-Marc Robichaud (VE9JM), Canada.
 
-> Development preview — v0.8. Automated builds and regression tests passed. Physical hardware validation of this build is pending. Use the exact supported hardware and retain a known-good recovery firmware.
+> Development preview — v0.9. Automated builds and regression tests passed. Physical hardware validation of this build is pending. Use the exact supported hardware and retain a known-good recovery firmware.
 
 ![Graphite dashboard](docs/assets/dashboard.png)
 
@@ -14,7 +14,12 @@ Independent open-source antenna analyzer firmware for the **4.3-inch DeepVNA 101
 - Consolidated analyzer, cable and chart menus.
 - Ten saved measurements with replacement confirmation, global metric/imperial units, battery percentage/voltage diagnostic.
 
-## v0.8 reliability update
+## v0.9 — Stripe support QR
+
+- Optional Stripe tip link replaces the former QR on the About page. All eight simulated theme displays decode to the same Stripe link.
+- ARM compilation and host regression tests passed; 648 bytes of flash remain. Physical validation is pending. [Detailed v0.9 notes](docs/v0.9-notes.md).
+
+## v0.8 reliability improvements
 
 - Battery estimate revised using 4.128 V observed after disconnecting USB; the actual ADC voltage and charging controls are unchanged.
 - Confirm calibration-slot replacement, reject matching OPEN/SHORT readings, restore calibration when cancelling, and clear stale Tune Mode calibration.
@@ -28,10 +33,12 @@ Experimental firmware is provided as-is, without warranty, to the extent permitt
 
 ## Downloads
 
-Latest private test build: [v0.8 test binary](docs/downloads/JMR-Meter-v0.8-HW32.bin) · [corresponding source](docs/downloads/JMR-Meter-v0.8-Source.zip).
+Latest experimental test build: [v0.9 test binary](docs/downloads/JMR-Meter-v0.9-HW32.bin) · [corresponding source](docs/downloads/JMR-Meter-v0.9-Source.zip).
 
-Previous build: [v0.7 binary](docs/downloads/JMR-Meter-v0.7-HW32.bin) · [v0.7 source](docs/downloads/JMR-Meter-v0.7-Source.zip).
-Before public launch, move matching release files to GitHub Releases, verify the links, and replace the provisional wording with the maintainer-approved test status.
+Previous build: [v0.8 binary](docs/downloads/JMR-Meter-v0.8-HW32.bin) · [v0.8 source](docs/downloads/JMR-Meter-v0.8-Source.zip).
+
+Earlier fallback: [v0.7 binary](docs/downloads/JMR-Meter-v0.7-HW32.bin) · [v0.7 source](docs/downloads/JMR-Meter-v0.7-Source.zip).
+Project website: https://robiaman.github.io/JMR-Meter/
 
 ## License and credits
 
@@ -39,4 +46,4 @@ GNU GPLv3; original source license and copyright notices must remain. Based on D
 
 ## Support
 
-[Buy VE9JM a coffee](https://buymeacoffee.com/robiamana) — optional contributions to ongoing projects.
+[Support VE9JM via Stripe](https://buy.stripe.com/00w7sN1uMeBIfsS5DM3VC00) — optional tips in appreciation of VE9JM’s open-source software and amateur radio projects. Payments are processed securely by Stripe.

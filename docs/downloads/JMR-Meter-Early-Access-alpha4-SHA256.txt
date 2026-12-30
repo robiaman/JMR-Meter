@@ -1,0 +1,5 @@
+0b82660690b7b25151eff94d6911a4bf28c1e8e8cad70aeacc7ddf736d9fb633  JMR-Meter-v1.1-alpha.4-F-HW22.bin
+128cdb5883f6be7f2b662fe1de8191b22d67ba7579bb06aa929dc47f7cef667e  JMR-Meter-v1.1-alpha.4-F-HW23.bin
+7c3c04e7ce5bcffebe31b4996ed0471346e0231e68c2909dc986a593d43b8d2f  JMR-Meter-v1.1-alpha.4-F-HW31-F103.bin
+8f069cb5bff8f26754fb75e0ecd96c0bdda48eecdbf015e6489beabffb297f21  JMR-Meter-v1.1-alpha.4-FV2-RevD.bin
+7b1d66b7a3c6f18551d2446edfd5f9af4e38844eb2a59826ddd1ee3a21ed922d  JMR-Meter-v1.1-alpha.4-FV3-MAX-RevB.bin

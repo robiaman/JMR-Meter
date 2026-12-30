@@ -1,0 +1,1 @@
+d72ced8c05426aba36ca36c342cbe6f8c2fed86b33fa0a2c1105348fcb71365a  JMR-Meter-v1.0.1-RC3-HW32.bin
